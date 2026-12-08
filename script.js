@@ -15,7 +15,7 @@ const projects = [
     description:
       "Analyzed banking customer data to identify churn patterns across geography, age, activity status, gender, and number of products.",
 
-    tools: ["Python", "Pandas", "SQL", "MySQL", "Power BI", "DAX"],
+    tools: ["Python", "SQL", "Power BI", "DAX"],
 
     image: "assets/Bank_Dashboard.png",
 
@@ -34,7 +34,7 @@ const projects = [
     description:
       "Analyzed e-commerce return patterns, return reasons, and profitability to identify high-return categories and provide business recommendations.",
 
-    tools: ["Python", "Pandas", "SQL", "Power BI", "Power Query", "DAX"],
+    tools: ["Python", "SQL", "Power BI", "Power Query", "DAX"],
 
     image: "assets/return_Dashboard.png",
 
@@ -53,7 +53,7 @@ const projects = [
     description:
       "Analyzed healthcare patient data to understand billing patterns, patient demographics, admission types, insurance-provider trends, and length of stay.",
 
-    tools: ["Python", "Pandas", "SQL", "Excel", "Power BI"],
+    tools: ["Python", "SQL", "Excel", "Power BI"],
 
     image: "assets/Dashboard.png",
 
